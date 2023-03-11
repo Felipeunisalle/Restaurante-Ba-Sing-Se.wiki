@@ -1,5 +1,5 @@
 # Bienvenido a Ba Sing Se
 Daniel Gonzalez<br>
-Juan Galvis 
-Maria Espinoza 
-Andrés Ramirez
+Juan Galvis<br>
+Maria Espinoza<br> 
+Andrés Ramirez<br>
