@@ -1,4 +1,4 @@
-# Bienvenido a Ba Sing Se
+# Bienvenidos a Ba Sing Se
 Daniel Gonzalez<br>
 Juan Galvis<br> Buenass
 Maria Espinoza<br> 
