@@ -1,57 +1,73 @@
 # Script de Base de datos Ba Sing Se
 Create DATABASE BaSingSe;
-USE BaSingSe;
-Create table Cliente
-(
-IdCliente int PRIMARY KEY,
-TipodeDocumento Varchar(50),
-NombreCliente Varchar(150),
-Direccion Varchar(150),
-Telefono Varchar(50),
-IdEmpleado Varchar(100)
-);
-create Table Factura
-(
-IdFactura iNT PRIMARY KEY,
-Fecha datetime,
-CantidaddeProducto int,
-CostoPorProduccion double,
-CostoTotal double
-);
-create Table Platos
-(
-IdPlato Varchar(100) PRIMARY KEY,
-NombrePlato Varchar(100),
-TipoDeProducto Varchar(100),
-Precio double
-);
-create Table Categoria
-(
-Region Varchar(100) PRIMARY KEY,
-Pais Varchar(100),
-Promocion Decimal (20),
-Descuento Decimal (20)
-);
+ USE BaSingSe;
+ Create table Clientes
+ ( 
+IdCliente INT NOT NULL,
+ TipodeDocumento Varchar(50) NOT NULL,
+ NombreCliente Varchar(150)NOT NULL, 
+Direccion Varchar(150)NOT NULL, 
+Telefono Numeric(10,0) NOT NULL, 
+PRIMARY KEY (IdCliente),
+foreign key (IdEmpleado) References Empleados (IdEmpleados),
+foreign key (IdFactura) References Factura (IdFactura)
 
-create Table Inventario
-(
-IdInventario INT PRIMARY KEY,
-IdMateriaPrima Varchar(100) ,
-Lote Varchar(100),
-FechaDeIngreso datetime,
-Cantidad Varchar(50),
-PrecioCompra double,
-IdProveedor Varchar(100),
-FechaDeVencimeinto date
+ );
+ CREATE TABLE Factura
+ ( 
+IdFactura INT NOT NULL, 
+Fecha datetime NOT NULL, 
+CantidadDeProducto int NOT NULL, 
+CostoPorProducto double,
+CostoTotal double NOT NULL,
+PRIMARY KEY (IdFactura),
+foreign key (IdPlato) References Plato (IdPlato)
 );
-
-create Table Proveedores
+ CREATE TABLE Platos
+( 
+IdPlato Varchar(100) NOT NULL,
+NombrePlato Varchar(100) NOT NULL,
+ TipoDeProducto Varchar(100) NOT NULL,
+ Precio double NOT NULL,
+PRIMARY KEY(IdPlato),
+foreign key (IdMateriaPrima) References Inventario (IdMateriaPrima),
+foreign key (IdRegion) References Categoria (IdRegion)
+); 
+CREATE TABLE Categoria
+ ( 
+Region Varchar(100) NOT NULL , 
+Pais Varchar(100) NOT NULL ,
+ Promocion Decimal (20.3),
+ Descuento Decimal (20.3),
+PRIMARY KEY (Region)
+);
+CREATE TABLE Inventario
+ (
+ IdMateriaPrima INT NOT NULL,
+ Lote Varchar(100) NOT NULL,
+ FechaDeIngreso datetime NOT NULL,
+ Cantidad Varchar(50) NOT NULL, 
+PrecioCompra double NOT NULL, 
+IdProveedor Varchar(100) NOT NULL, 
+FechaDeVencimeinto date NOT NULL,
+PRIMARY KEY(IdMateriaPrima)
+);
+CREATE TABLE InventarioDeProveedor
 (
-IdProveedores Varchar(100) PRIMARY KEY,
-NombreProveedor Varchar(100),
-TipoDeProveedor Varchar(100),
-TelefonoProveedor Numeric (50),
-DireccionProveedor Varchar(150),
+IdInventarioDeProveedor INT ,
+PRIMARY KEY (IdInventarioDeProveedor),
+foreign key (IdMateriaPrima) References Inventario (IdMateriaPrima),
+foreign key (IdProveedores) References Proveedores (IdProveedores)
+
+);
+CREATE TABLE Proveedores
+ (
+IdProveedores Varchar(100) NOT NULL, 
+NombreProveedor Varchar(100) NOT NULL,
+ TipoDeProveedor Varchar(100) NOT NULL,
+ TelefonoProveedor Numeric (50.0) NOT NULL,
+ DireccionProveedor Varchar(150) NOT NULL, 
 Flete Double,
-LeadTime date
+LeadTime date NOT NULL,
+PRIMARY KEY (IdProveedores)
 )
