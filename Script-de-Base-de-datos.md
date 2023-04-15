@@ -199,3 +199,10 @@ SELECT '2023/2/18/22/55/06', '7', '45900','321300','12' UNION ALL
 SELECT '2023/2/22/13/45/06', '1', '45900','45900','2' UNION ALL
 SELECT '2023/2/22/15/55/06', '10', '45900','459000','6';
 select * from factura;
+
+Insert into Inventario de proveedor
+(
+IdProveedor,
+IdInventario
+)
+select '1','3' union all
