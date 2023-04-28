@@ -1,6 +1,2 @@
 # Bienvenidos a Ba Sing Se
-Daniel Felipe Gonzalez Guzman<br>
-Juan Pablo Galvis Navarro<br> 
-Maria Paula Espinosa Bolivar<br> 
-Andrés Felipe Ramirez Gomez <br>
-![Mizunara-2](https://user-images.githubusercontent.com/125757874/224506813-22fe0320-8027-4fb8-b2d1-444a7bceaf40.jpeg)
+![Historia de apertura de restaurante y grill (1)](https://user-images.githubusercontent.com/125758085/235210223-b38cefb0-6fdc-48de-9b8e-1d422084a90e.png)
