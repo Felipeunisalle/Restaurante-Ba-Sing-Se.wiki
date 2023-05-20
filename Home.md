@@ -7,8 +7,10 @@
 
 ## Conformación
 
-|    Apellidos   |  Nombres  |        Correo @uniandes          |              Usuario de GitHub                  | 
-| -------------- | --------- | -------------------------------- | ----------------------------------------------- | 
-|ESPINOSA BOLIVAR|MARIA PAULA|MESPINOSA41@UNISALLE.EDU.CO|https://github.com/mvegaruniandes|  
-
-![Ba Sing Se](https://user-images.githubusercontent.com/125758085/235211535-6752cdc8-f631-447c-896b-3c561e5bc0d5.png)
+|    Apellidos   |  Nombres  |                         Correo @uniandes                    |              Usuario de GitHub                  | 
+| -------------- | --------- | ----------------------------------------------------------- | ----------------------------------------------- | 
+|ESPINOSA BOLIVAR| MARIA PAULA | MESPINOSA41@UNISALLE.EDU.CO |https://github.com/mvegaruniandes|  
+| RAMIREZ GOMEZ  |ANDRES FELIPE|ANDRAMIREZ79@UNISALLE.EDU.CO |
+|GONZALES GUZMAN |DANIEL FELIPE| DGONZALEZ14@UNISALLE.EDU.CO |
+| GALVIS NAVARRO |  JUAN PABLO |  JGALVIS99@UNISALLE.EDU.CO  |
+![Ba Sing Se](https://github.com/Felipeunisalle/Restaurante-Ba-Sing-Se/assets/125758085/1b6cb2eb-c8f0-4728-9c00-0bfb808cd3e4)
