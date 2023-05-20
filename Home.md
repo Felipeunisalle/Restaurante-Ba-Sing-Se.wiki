@@ -10,7 +10,7 @@
 |    Apellidos   |  Nombres  |                         Correo @uniandes                    |              Usuario de GitHub                  | 
 | -------------- | --------- | ----------------------------------------------------------- | ----------------------------------------------- | 
 |ESPINOSA BOLIVAR|MARIA PAULA|MESPINOSA42@UNISALLE.EDU.CO|https://github.com/MespinosaUnisalle|  
-|RAMIREZ GOMEZ|ANDRES FELIPE|ANDRAMIREZ79@UNISALLE.EDU.CO|https://github.com/andii0121|  
+|RAMIREZ GOMEZ|ANDRES FELIPE|ANDRAMIREZ79@UNISALLE.EDU.CO|https://github.com/andyy0121|  
 |GONZALES GUZMAN|DANIEL FELIPE|DGONZALEZ14@UNISALLE.EDU.CO|https://github.com/Felipeunisalle|  
 |GALVIS NAVARRO|JUAN PABLO|JGALVIS99@UNISALLE.EDU.CO|https://github.com/juangalvisalle|  
 
