@@ -1,4 +1,4 @@
-# PROYECTO BA SING SE!
+# PROYECTO BA SING SE
 
 |       Nombre          |       Asignatura     |
 | --------------------  | -------------------- |
