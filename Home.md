@@ -1,5 +1,4 @@
-# Bienvenidos a Ba Sing Se
-# PROYECTO ESTUDIANTES
+# BIENVENIDOS A BA SING SE!
 
 |       Nombre          |       Asignatura     |
 | --------------------  | -------------------- |
